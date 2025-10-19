@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="todoList">
+            <h1>My Todo List</h1>
+            <div class="semangatContainer">
+                <div class="detail">
+                    <h2>You Can Do It!</h2>
+                    <h5>Semangat Pocuttt!!</h5>
+                    <div id="progress"></div>
+                    <div id="pencapaian">
+                        <p id="nilai">0 / 0</p>
+                    </div>
+                </div>
+            </div>
+            <form class="inputList">
+                <input type="text" id="inputTugas" placeholder="Masukkan tugas baru">
+                <button type="submit" id="tambahTugas"><i class="fa-solid fa-plus"></i></button>
+            </form>
+            <div class="todoContainer">
+                <ul id="listTugas"></ul>
+                <img class="todoImage" src="TodoList.png" alt="" width="230px"height="230px">
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+</body>
+</html>
